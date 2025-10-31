@@ -1,0 +1,39 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mapa Interativo (Leaflet)</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Mapa Interativo com Leaflet (sem API key)</h1>
+
+    <div id="map"></div>
+
+    <div id="controls">
+        <button id="btn-locate">Minha localização</button>
+        <input id="search-input" placeholder="Digite lat,lng (ex: -23.55,-46.63)" />
+        <button id="btn-search">Ir</button>
+        <button id="btn-clear">Limpar marcadores</button>
+        <br />
+        <input id="city-input" placeholder="Digite o nome da cidade (ex: Rio de Janeiro)" />
+        <button id="btn-search-city">Buscar cidade</button>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Seu script JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
